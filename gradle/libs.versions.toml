@@ -3,7 +3,7 @@ agp = "9.5.3"
 # AGP 9 compiles Kotlin natively; the Compose compiler plugin pins the Kotlin
 # version (they must always match).
 kotlin = "2.4.21"
-composeBom = "2026.11.01"
+composeBom = "2026.12.00"
 activityCompose = "1.13.0"
 camera = "1.7.0"
 coil = "3.6.3"
